@@ -1,0 +1,217 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    flex-wrap: nowrap; /* prevents items from breaking to next line */
+}
+
+/* Left: logo + text */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0; /* logo never shrinks */
+}
+
+/* Center menu */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 28px; /* slightly reduced spacing */
+    margin: 0;
+    padding: 0;
+    flex-shrink: 1; /* menu shrinks before pushing button */
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 1rem;
+    white-space: nowrap; /* prevents text wrapping */
+}
+
+/* Right button */
+.nav-register-btn {
+    background: #007bff;
+    padding: 10px 22px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    flex-shrink: 0; /* button stays in place */
+    white-space: nowrap; /* prevents wrapping */
+    margin-right: 50px;
+}
+
+/* Push hero down */
+.hero {
+    margin-top: 90px;
+}
+
+/* HERO */
+.hero {
+    background: url("./Assets/banner.jpg") center/cover no-repeat;
+    height: 70vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    max-width: 700px;
+    color: #fff;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.btn-primary {
+    background: #007bff;
+    padding: 12px 25px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* SPEAKERS */
+.speakers {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.speaker-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.speaker-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.speaker-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.track {
+    font-weight: bold;
+    color: #007bff;
+}
+
+.role {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* PRICING */
+.spot{
+    font-size: 45px;
+}
+.pricing {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.price-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+}
+
+.price-card.pro {
+    border-color: #007bff;
+    background-color: #0D1B2A;
+    color: #fff;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.price-card ul {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.btn-secondary {
+    background: #007bff;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+/* AI SECTION */
+.ai-section {
+    background: #EDE9FE;
+    color: #9F67EA;
+    padding: 140px;
+    text-align: center;
+    border: 3px dashed #fff;
+    margin: 40px;
+    border-radius: 10px;
+}
+.ai-section h3{
+    font-size: 20px;
+    color: #7C3AED;
+}
